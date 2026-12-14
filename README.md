@@ -35,7 +35,7 @@ Ensure you have the following before setting up the project:
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/yourusername/waitlist-webpage.git
+   git clone https://github.com/mandarwagh9/waitlist-webpage.git
    cd waitlist-webpage
    ```
 
@@ -93,7 +93,7 @@ Feel free to open issues or submit pull requests if you have suggestions or impr
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
 
 ---
 
